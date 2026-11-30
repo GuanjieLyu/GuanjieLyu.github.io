@@ -109,6 +109,8 @@ sections:
            Bernstein-smoothed estimation and bootstrap inference for the lower-tail Spearman's rho curve</a>.
         <span style="font-style: italic;">Journal of Statistical Computation and Simulation</span>. In Press.
         <a href="https://www.tandfonline.com/doi/full/10.1080/00949655.2026.2736798" target="_blank" style="color: white; background-color: #555; padding: 1px 6px; border-radius: 3px; text-decoration: none; font-size:                           0.85em;">Paper</a>
+        <a href="https://github.com/FredericOuimetMcGill/Spearman" target="_blank" style="color: white; background-color: #555; padding: 1px 6px; border-radius: 3px; text-decoration: none; font-size:
+         0.85em;">R Code</a>
         </li>
 
         <li style="counter-increment: ref;">

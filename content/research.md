@@ -99,7 +99,8 @@ sections:
         <li style="counter-increment: ref;">
         <strong>Guanjie Lyu</strong>, Mohamed Belalia<sup>*</sup>. (2026).
         <a target="_blank" style="text-decoration: underline;">Testing equality between the dependence structures of two samples using Bernstein polynomials</a>.
-        <span style="font-style: italic;">Statistical Papers</span>. Accepted.
+        <span style="font-style: italic;">Statistical Papers</span>. In Press.
+        <a href="https://link.springer.com/article/10.1007/s00362-026-01926-8?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20261130&utm_content=10.1007/s00362-026-01926-8" target="_blank" style="color:          white; background-color: #555; padding: 1px 6px; border-radius: 3px; text-decoration: none; font-size: 0.85em;">Paper</a>
         </li>
 
         <li>

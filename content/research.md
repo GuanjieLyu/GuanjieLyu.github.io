@@ -120,8 +120,6 @@ sections:
         <a href="https://www.tandfonline.com/doi/full/10.1080/10485252.2026.2736545" target="_blank" style="color: white; background-color: #555; padding: 1px 6px; border-radius: 3px; text-decoration: none; font-size:                           0.85em;">Paper</a>
         </li>
 
-
-
         <li>
         <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>，Lihui Liu. (2026).
         <a target="_blank" style="text-decoration: underline;">Copula-based joint modeling of emergency department visits with time-varying dependence</a>.

@@ -44,61 +44,61 @@ sections:
         <ol class="pub-list">
 
         <li>
-        <strong>Guanjie Lyu</strong><sup>*</sup>, Mohamed Belalia, Abdulkadir Hussein. (2026+).
+        <strong>Guanjie Lyu</strong><sup>*</sup>, Mohamed Belalia, Abdulkadir Hussein. (2027+).
         <a target="_blank" style="text-decoration: underline;">Marginalized two-part quantile regression for paired semicontinuous outcomes via
            copulas</a>.
         </li>
 
 
         <li>
-        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2026+).
+        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">Copula-based bivariate additive quantile regression with enriched asymmetric
           Laplace margins</a>.
         </li>
 
         <li>
-         <strong>Guanjie Lyu</strong><sup>*</sup>. (2026+).
+         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">	Quantile&ndash;expectile calibration curves for distributional shape:
            estimation, inference, and symmetry testing</a>.
         </li>
 
         <li>
-         <strong>Guanjie Lyu</strong><sup>*</sup>. (2026+).
+         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">	Minimum-information bivariate extreme-value copulas with prescribed Kendall's tau
          and upper tail dependence</a>.
         </li>
 
         <li>
-         Cindy Feng<sup>*</sup>, <strong>Guanjie Lyu</strong>. (2026+).
+         Cindy Feng<sup>*</sup>, <strong>Guanjie Lyu</strong>. (2027+).
         <a target="_blank" style="text-decoration: underline;">	Residual Dependence Diagnostics for Copula Regression Models Based on Rosenblatt Transformations</a>.
         </li>
 
         <li>
-        <strong>Guanjie Lyu</strong><sup>*</sup>, Selim Orhun Susam. (2026+).
+        <strong>Guanjie Lyu</strong><sup>*</sup>, Selim Orhun Susam. (2027+).
         <a target="_blank" style="text-decoration: underline;">
            On the moving-boundary expansions for the empirical Bernstein copula</a>.
         </li>
 
         <li>
-        <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>. (2026+).
+        <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">	Copula-Based Bivariate Distributional Regression for Estimating Joint and Conditional Exceedance Probabilities in Overdispersed Count Data</a>.
         </li>
 
         <li>
-        <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>, Lihui Liu. (2026+).
+        <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>, Lihui Liu. (2027+).
         <a target="_blank" style="text-decoration: underline;">Copula-Based Joint Modelling of Emergency
          Department Length of Stay and Readmission with Endogeneity</a>.
         </li>
 
         <!--
         <li>
-        Mohamed Belalia, Yuling Chen<sup>&dagger;</sup>, <strong>Guanjie Lyu</strong><sup>*</sup>. (2026+).
+        Mohamed Belalia, Yuling Chen<sup>&dagger;</sup>, <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">On the computation and efficiency of the integrated empirical copula process for testing independence</a>.
         </li>
         -->
 
         <li>
-        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2026+).
+        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">Semiparametric copula-based quantile regression for semicontinuous
          outcomes with application to healthcare data</a>.
         </li>
@@ -190,27 +190,27 @@ sections:
         <ol class="pub-list">
 
         <li>
-        <strong>Guanjie Lyu</strong><sup>*</sup>. (2026+).
+        <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">
            Two-sample phi-divergence rank tests for one-sided versatile
            alternatives</a>.
         </li>
 
         <li>
-         Mohamed Belalia<sup>*</sup>, Lahcen Douge, <strong>Guanjie Lyu</strong>. (2026+).
+         Mohamed Belalia<sup>*</sup>, Lahcen Douge, <strong>Guanjie Lyu</strong>. (2027+).
          <a target="_blank" style="text-decoration: underline;">	Nonparametric estimation of Expected Shortfall under weak dependence</a>.
         </li>
 
 
         <li>
-        <strong>Guanjie Lyu</strong>, Fr&eacute;d&eacute;ric Ouimet<sup>*</sup>, Cindy Feng. (2026+).
+        <strong>Guanjie Lyu</strong>, Fr&eacute;d&eacute;ric Ouimet<sup>*</sup>, Cindy Feng. (2027+).
         <a target="_blank" style="text-decoration: underline;">
            Tweedie-based nonparametric estimation for semicontinuous mixed densities</a>.
         </li>
 
         <!--
         <li>
-        Hanen Daayeb, Wissem Jedidi, Salah Khardani, <strong>Guanjie Lyu</strong>, Fr&eacute;d&eacute;ric Ouimet<sup>*</sup>. (2026+).
+        Hanen Daayeb, Wissem Jedidi, Salah Khardani, <strong>Guanjie Lyu</strong>, Fr&eacute;d&eacute;ric Ouimet<sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">
          Dirichlet kernel density estimation on the simplex with missing data</a>.
         </li>
@@ -296,7 +296,7 @@ sections:
 
         <!--
         <li>
-         Lihui Liu, <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>. (2026+).
+         Lihui Liu, <strong>Guanjie Lyu</strong>, Cindy Feng<sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">Inpatient Mental Health and Substance Use Service Use in Nova Scotia: Hospitalization Rates and Length of Stay, 2017–2023</a>.
         </li>
         -->

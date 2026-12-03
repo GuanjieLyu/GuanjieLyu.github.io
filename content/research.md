@@ -44,6 +44,13 @@ sections:
         <ol class="pub-list">
 
         <li>
+        <strong>Guanjie Lyu</strong><sup>*</sup>, Mohamed Belalia, Abdulkadir Hussein. (2026+).
+        <a target="_blank" style="text-decoration: underline;">Marginalized two-part quantile regression for paired semicontinuous outcomes via
+           copulas</a>.
+        </li>
+
+
+        <li>
         <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2026+).
         <a target="_blank" style="text-decoration: underline;">Copula-based bivariate additive quantile regression with enriched asymmetric
           Laplace margins</a>.

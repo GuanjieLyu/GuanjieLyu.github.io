@@ -56,11 +56,6 @@ sections:
           Laplace margins</a>.
         </li>
 
-        <li>
-         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
-        <a target="_blank" style="text-decoration: underline;">	Quantile&ndash;expectile calibration curves for distributional shape:
-           estimation, inference, and symmetry testing</a>.
-        </li>
 
         <li>
          <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
@@ -188,6 +183,12 @@ sections:
         </h2>
 
         <ol class="pub-list">
+
+        <li>
+         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
+        <a target="_blank" style="text-decoration: underline;">	Distributional shape ordering and simultaneous inference
+	        via quantile&ndash;expectile calibration curves</a>.
+        </li>
 
         <li>
         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).

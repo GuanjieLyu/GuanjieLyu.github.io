@@ -186,8 +186,7 @@ sections:
 
         <li>
          <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
-        <a target="_blank" style="text-decoration: underline;">	Distributional shape ordering and simultaneous inference
-	        via quantile&ndash;expectile calibration curves</a>.
+        <a target="_blank" style="text-decoration: underline;">	Distributional shape ordering and simultaneous inference via quantile&ndash;expectile calibration curves</a>.
         </li>
 
         <li>

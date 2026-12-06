@@ -44,6 +44,11 @@ sections:
         <ol class="pub-list">
 
         <li>
+         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
+        <a target="_blank" style="text-decoration: underline;">	Testing independence with integrated empirical copulas: characterization, computation and local efficiency</a>.
+        </li>
+
+        <li>
         <strong>Guanjie Lyu</strong><sup>*</sup>, Mohamed Belalia, Abdulkadir Hussein. (2027+).
         <a target="_blank" style="text-decoration: underline;">Marginalized two-part quantile regression for paired semicontinuous outcomes via
            copulas</a>.
@@ -183,11 +188,6 @@ sections:
         </h2>
 
         <ol class="pub-list">
-
-        <li>
-         <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
-        <a target="_blank" style="text-decoration: underline;">	Testing independence with integrated empirical copulas: characterization, computation and local efficiency</a>.
-        </li>
 
         <li>
          <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).

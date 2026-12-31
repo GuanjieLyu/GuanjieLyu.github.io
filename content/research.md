@@ -43,6 +43,13 @@ sections:
 
         <ol class="pub-list">
 
+
+        <li>
+        Xin-Wei Huang, Shuyi Liang, Takeshi Emura, Chang-Xing Ma, <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
+        <a target="_blank" style="text-decoration: underline;">Choice of association model for inference on a
+          common risk difference in stratified studies of paired organs</a>.
+        </li>
+
         <li>
          <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
         <a target="_blank" style="text-decoration: underline;">	Testing independence with integrated empirical copulas: characterization, computation and local efficiency</a>.

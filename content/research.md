@@ -63,7 +63,7 @@ sections:
 
 
         <li>
-        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2027+).
+        <strong>Guanjie Lyu</strong>, Mohamed Belalia<sup>*</sup>, Abdulkadir Hussein. (2027+).
         <a target="_blank" style="text-decoration: underline;">Copula-based bivariate additive quantile regression with enriched asymmetric
           Laplace margins</a>.
         </li>
@@ -105,7 +105,7 @@ sections:
         -->
 
         <li>
-        <strong>Guanjie Lyu</strong>, Mohamed Belalia, Abdulkadir Hussein<sup>*</sup>. (2027+).
+        <strong>Guanjie Lyu</strong>, Mohamed Belalia<sup>*</sup>, Abdulkadir Hussein. (2027+).
         <a target="_blank" style="text-decoration: underline;">Semiparametric copula-based quantile regression for semicontinuous
          outcomes with application to healthcare data</a>.
         </li>
@@ -198,7 +198,7 @@ sections:
 
         <li>
          <strong>Guanjie Lyu</strong><sup>*</sup>. (2027+).
-        <a target="_blank" style="text-decoration: underline;">	Symmetry testing and distributional shape ordering via quantile&ndash;expectile calibration curves</a>.
+        <a target="_blank" style="text-decoration: underline;">	Testing symmetry about an unknown center using quantile&ndash;expectile calibration curves</a>.
         </li>
 
         <li>
